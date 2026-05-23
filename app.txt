@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Login Feature Added
+=======
+Dashboard Feature Added
+>>>>>>> feature-dashboard
