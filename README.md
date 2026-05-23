@@ -1,0 +1,2 @@
+# gitconflit1
+GITCONFLIT
